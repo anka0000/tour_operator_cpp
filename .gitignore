@@ -1,0 +1,18 @@
+# Скомпилированные файлы
+bin/
+obj/
+*.o
+tour_operator
+tour_operator.exe
+
+# Файлы данных (если не хотите загружать)
+tours.txt
+
+# Временные файлы
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
